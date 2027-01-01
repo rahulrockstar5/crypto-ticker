@@ -2,6 +2,7 @@
 
 Live crypto prices on a Raspberry Pi with a 3.5" screen. Change coins, colours and layout from your phone.
 
+![Layouts (sample prices)](preview.png)
 
 ## What you need
 - Raspberry Pi 3B (tested). Other models may work.
@@ -44,6 +45,7 @@ Open `http://<pi-ip>:8080` on a phone on the same Wi-Fi. Tap the screen to skip 
 | Upside down | Change the rotation on the settings page |
 | Red OFFLINE bar | Check the Pi's internet connection |
 
+Errors: `journalctl -t python3 -n 20`
 
 ## Credits
 Prices from Binance's public market data. Logos from [cryptocurrency-icons](https://github.com/spothq/cryptocurrency-icons).
